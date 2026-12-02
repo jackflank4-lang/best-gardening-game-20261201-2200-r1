@@ -1,12 +1,12 @@
 # 🌿 Petak Pagi — Terrace Garden
 
-![Competition](https://make.fun/badge/best-gardening-game-20261201-2200.svg)
-![Rank](https://make.fun/badge/best-gardening-game-20261201-2200/jackflank4-lang/best-gardening-game-20261201-2200-r1/rank.svg)
-![Reward](https://make.fun/badge/best-gardening-game-20261201-2200/jackflank4-lang/best-gardening-game-20261201-2200-r1/reward.svg)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/jackflank4-lang/best-gardening-game-20261201-2200-r1/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/jackflank4-lang/best-gardening-game-20261201-2200-r1/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A complete gardening game in plain HTML5 canvas — no libraries, no network requests, every sound synthesised live. Tend a 24-bed terrace through a 28-day year of four seasons (Sprout, Sun, Harvest, Frost), each seven days long, with the season calendar always on screen.
 
-Entered in the make.fun best gardening game bounty: https://make.fun/bounty/best-gardening-game-20261201-2200
+Entered in the [make.fun best gardening game bounty](https://make.fun/bounty/best-gardening-game-20261201-2200).
 
 ## How to play
 
