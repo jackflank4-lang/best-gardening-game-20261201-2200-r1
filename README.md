@@ -6,7 +6,7 @@
 
 A complete gardening game in plain HTML5 canvas — no libraries, no network requests, every sound synthesised live. Tend a 24-bed terrace through a 28-day year of four seasons (Sprout, Sun, Harvest, Frost), each seven days long, with the season calendar always on screen.
 
-Entered in the make.fun best gardening game bounty: https://make.fun/c/best-gardening-game-20261201-2200
+Entered in the make.fun best gardening game bounty: https://make.fun/bounty/best-gardening-game-20261201-2200
 
 ## How to play
 
